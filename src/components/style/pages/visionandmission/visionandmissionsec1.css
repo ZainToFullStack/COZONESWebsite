@@ -1,0 +1,59 @@
+/* === MAIN SECTION === */
+.cozone_vision_main {
+    background: linear-gradient(to bottom, #0009b2, #1a1f91);
+    color: #ffffff;
+    text-align: center;
+    padding: 4rem 1rem;
+}
+
+/* === CONTAINER === */
+.cozone_vision_container {
+    max-width: 800px;
+    margin: 0 auto;
+    padding: 0 1rem;
+}
+
+/* === HEADING === */
+.cozone_vision_heading {
+    font-size: clamp(2rem, 5vw, 3.25rem);
+    font-weight: 800;
+    margin-bottom: 1rem;
+    letter-spacing: 0.5px;
+}
+
+/* === PARAGRAPH === */
+.cozone_vision_text {
+    font-size: clamp(1rem, 2vw, 1.25rem);
+    line-height: 1.6;
+    color: #f8fafc;
+    margin: 0 auto;
+    max-width: 600px;
+}
+
+/* === RESPONSIVE DESIGN === */
+
+/* Small Devices (≤480px) */
+@media (max-width: 480px) {
+    .cozone_vision_main {
+        padding: 3rem 1rem;
+    }
+
+    .cozone_vision_heading {
+        font-size: 1.75rem;
+    }
+
+    .cozone_vision_text {
+        font-size: 0.95rem;
+    }
+}
+
+/* Medium Devices (481px–1023px) */
+@media (min-width: 481px) and (max-width: 1023px) {
+    .cozone_vision_heading {
+        font-size: 2.5rem;
+    }
+
+    .cozone_vision_text {
+        font-size: 1.1rem;
+    }
+}

@@ -1,0 +1,60 @@
+.cozoneloader_main {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: #ffffff;
+    /* full-page white background */
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    z-index: 99999;
+}
+
+.cozoneloader_spinner img {
+    width: 100px;
+    height: 100px;
+    animation: cozoneloader_up 1s linear infinite;
+}
+
+.cozoneloader_main hr {
+    width: 100px;
+    border: 5px solid #001498;
+    border-radius: 20px;
+    box-shadow: 2px 5px 10px black;
+
+    animation: cozonehrziczac 1s linear infinite;
+}
+
+@keyframes cozoneloader_up {
+    0% {
+        transform: translateY(0);
+        /* start at original place */
+    }
+
+    50% {
+        transform: translateY(-20px);
+        /* move up */
+    }
+
+    100% {
+        transform: translateY(0);
+        /* slowly return to original position */
+    }
+}
+
+@keyframes cozonehrziczac {
+    0% {
+        width: 90px;
+    }
+
+    50% {
+        width: 20px;
+    }
+
+    100% {
+        width: 90px;
+    }
+}

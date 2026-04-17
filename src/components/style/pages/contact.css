@@ -1,0 +1,47 @@
+.CozoneContactSec1_maincontainer {
+    border-radius: 20px;
+    height: 400px;
+    width: 100%;
+    color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    box-sizing: border-box;
+    border: 10px solid white;
+    background-color: #011ccd;
+
+}
+
+.cozonecontactsec1_text h1 {
+    font-size: 3rem;
+    font-weight: 600;
+    margin-bottom: 0.5rem;
+}
+
+@media screen and (max-width:426px) {
+    .cozonecontactsec1_text h1 {
+        font-size: 40px;
+    }
+
+    .CozoneContactSec1_maincontainer {
+        height: 300px;
+    }
+
+}
+
+@media screen and (max-width:376px) {
+    .CozoneContactSec1_maincontainer {
+        height: 250px;
+    }
+
+}
+
+@media screen and (max-width:321px) {
+
+    .cozonecontactsec1_text h1 {
+        font-size: 30px;
+    }
+     .CozoneContactSec1_maincontainer {
+        height: 200px;
+    }
+}

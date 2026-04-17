@@ -1,0 +1,79 @@
+.cozonefaq_section {
+    background-color: #fff;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 3rem 1rem;
+}
+
+.cozonefaq_heading {
+    font-size: 2.5rem;
+    font-weight: 800;
+    color: #011ccd;
+    text-align: center;
+}
+
+.cozonefaq_subtitle {
+    margin-top: 0.5rem;
+    text-align: center;
+    color: #475569;
+    font-size: 1.125rem;
+    max-width: 36rem;
+}
+
+.cozonefaq_container {
+    margin-top: 2.5rem;
+    background-color: #fff;
+    border-radius: 0.75rem;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.08);
+    padding: 1.5rem;
+    width: 100%;
+    max-width: 56rem;
+}
+
+.cozonefaq_item {
+    border: 1px solid #e2e8f0;
+    border-radius: 0.5rem;
+    margin-bottom: 0.75rem;
+    overflow: hidden;
+    transition: all 0.3s ease;
+}
+
+.cozonefaq_summary {
+    font-weight: 600;
+    cursor: pointer;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1rem;
+}
+
+.cozonefaq_arrow {
+    width: 1.25rem;
+    height: 1.25rem;
+    color: #011ccd;
+    transition: transform 0.3s ease;
+}
+
+.cozonefaq_arrow.rotate {
+    transform: rotate(180deg);
+}
+
+.cozonefaq_answer {
+    max-height: 0;
+    overflow: hidden;
+    padding: 0 1rem;
+    transition: max-height 0.4s ease, padding 0.3s ease;
+}
+
+.cozonefaq_answer.open {
+    max-height: 500px;
+    /* adjust if answer content is longer */
+    padding: 0.75rem 1rem 1rem 1rem;
+}
+
+.cozonefaq_text {
+    color: #374151;
+    line-height: 1.6;
+    margin: 0;
+}

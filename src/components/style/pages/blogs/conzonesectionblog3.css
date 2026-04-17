@@ -1,0 +1,107 @@
+/* conzonesectionblog2.css */
+
+/* Container for all blog cards */
+.blog-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 2rem;
+    padding: 2rem;
+    background-color: #f9f9f9;
+    justify-items: center;
+    /* center items horizontally */
+    align-items: start;
+    /* align cards at the top */
+}
+
+/* Individual blog card */
+.blog-card {
+    background-color: #ffffff;
+    /* white card */
+    border-radius: 0.75rem;
+    padding: 1.5rem;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.08);
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    width: 100%;
+    /* full width in its grid cell */
+    max-width: 350px;
+    /* optional max width to control size */
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    text-align: center;
+    /* center text inside the card */
+}
+
+.blog-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.12);
+}
+
+/* Blog title */
+.blog-card h2 {
+    color: #011CCD;
+    /* your blue color */
+    font-size: 1.5rem;
+    margin-bottom: 1rem;
+}
+
+/* Blog intro text */
+.blog-card p {
+    color: #555555;
+    /* dark gray for readability */
+    font-size: 1rem;
+    line-height: 1.5;
+    margin-bottom: 1.5rem;
+    display: -webkit-box;
+    -webkit-line-clamp: 4;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    /* border: 2px solid green; */
+
+}
+
+/* Read More link */
+.blog-card .read-more {
+    text-decoration: none;
+    background-color: #011CCD;
+    color: #ffffff;
+    padding: 0.5rem 1rem;
+    border-radius: 0.5rem;
+    font-weight: 600;
+    text-align: center;
+    transition: background-color 0.3s ease;
+}
+
+.blog-card .read-more:hover {
+    background-color: #0033a0;
+    /* slightly darker blue on hover */
+}
+
+/* Responsive adjustments */
+@media (max-width: 1024px) {
+    .blog-container {
+        grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+        gap: 1.5rem;
+    }
+
+    .blog-card {
+        max-width: 300px;
+    }
+}
+
+@media (max-width: 768px) {
+    .blog-container {
+        grid-template-columns: 1fr;
+        /* single column for mobile */
+        padding: 1rem;
+    }
+
+    .blog-card h2 {
+        font-size: 1.25rem;
+    }
+
+    .blog-card p {
+        font-size: 0.95rem;
+    }
+}

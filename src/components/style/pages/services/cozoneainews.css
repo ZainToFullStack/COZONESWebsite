@@ -1,0 +1,183 @@
+/* 🌐 AI News Section */
+.ai-news-container {
+    width: 100%;
+    margin: 50px auto;
+    padding: 40px 5%;
+    font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+    color: #222;
+    background-color: #f9f9f9;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+    box-sizing: border-box;
+}
+
+.ai-news-container h1 {
+    font-size: 2rem;
+    font-weight: 700;
+    text-align: left;
+    color: #011ccd;
+    margin-bottom: 40px;
+}
+
+/* 🧱 GRID Layout */
+.ai-news-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 25px;
+    width: 100%;
+}
+
+/* 📰 Article Card */
+.ai-article {
+    background: #fff;
+    border-radius: 10px;
+    padding: 20px;
+    /* box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08); */
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+    border-bottom: 10px solid #011ccd;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    /* Ensures bottom spacing */
+    height: 100%;
+}
+
+.ai-article:hover {
+    /* transform: translateY(4px); */
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+}
+
+
+.imcontainer {
+    overflow: hidden;
+    border-radius: 10px;
+    margin-bottom: 12px;
+    height: 100%;
+    width: 100%;
+
+}
+
+.ai-article img {
+    height: 100%;
+    width: 100%;
+    object-fit: cover;
+    object-position: center center;
+    transition: all ease-in-out 0.56s;
+}
+
+.ai-article:hover img {
+    scale: 1.2;
+}
+
+.ai-article-content {
+    flex-grow: 1;
+}
+
+.ai-article h2 {
+    font-size: 1.2rem;
+    margin-bottom: 10px;
+    color: #011ccd;
+    /* line-height: 1.4; */
+    text-align: left;
+}
+
+.ai-article p {
+    font-size: 0.95rem;
+    line-height: 1.5;
+    color: #555;
+    margin-bottom: 12px;
+}
+
+.ai-article span {
+    text-align: right;
+}
+
+.ai-article .newsaibtn {
+    text-align: right;
+    border: 2px solid #011ccd;
+    padding: 5px 20px;
+    border-radius: 20px;
+    background-color: #011ccd;
+    text-decoration: none;
+    color: white;
+    transition: all ease-in-out 0.56s;
+}
+
+.ai-article .newsaibtn:hover {
+
+    color: #011ccd;
+    background-color: white;
+}
+
+/* 📘 Read More Button */
+.ai-readmore-btn {
+    align-self: flex-start;
+    background: #011ccd;
+    color: white;
+    text-decoration: none;
+    font-weight: 600;
+    padding: 10px 16px;
+    border-radius: 6px;
+    transition: background 0.3s ease;
+    margin-top: auto;
+    /* pushes button to bottom */
+}
+
+.ai-readmore-btn:hover {
+    background: #011ccd;
+}
+
+
+
+/* Simple loader spinner */
+.ai-loader {
+    border: 5px solid #f3f3f3;
+    /* Light grey */
+    border-top: 5px solid #011ccd;
+    /* Blue */
+    border-radius: 50%;
+    width: 50px;
+    height: 50px;
+    animation: spin 1s linear infinite;
+    margin: 50px auto;
+}
+
+@keyframes spin {
+    0% {
+        transform: rotate(0deg);
+    }
+
+    100% {
+        transform: rotate(360deg);
+    }
+}
+
+
+/* 📱 Responsive */
+@media (max-width: 768px) {
+    .ai-news-container {
+        padding: 25px 15px;
+    }
+
+    .ai-article img {
+        height: 180px;
+    }
+
+    .ai-news-container h1 {
+        font-size: 1.7rem;
+    }
+}
+
+@media (max-width: 480px) {
+    .ai-article {
+        padding: 15px;
+    }
+
+    .ai-article h2 {
+        font-size: 1.05rem;
+    }
+
+    .ai-article p {
+        font-size: 0.9rem;
+    }
+}

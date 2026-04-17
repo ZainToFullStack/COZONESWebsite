@@ -1,0 +1,169 @@
+.cozonescontactsec2_container {
+    display: flex;
+    flex-direction: column;
+    gap: 2rem;
+    background: #ffffff;
+    /* main container stays white */
+    padding: 2rem;
+    border-radius: 1rem;
+}
+
+@media (min-width: 768px) {
+    .cozonescontactsec2_container {
+        flex-direction: row;
+        gap: 4rem;
+    }
+}
+
+/* Left Info Section */
+.cozonescontactsec2_info {
+    background-color: #011CCD;
+    /* updated main blue color */
+    color: white;
+    flex: 1;
+    padding: 2rem;
+    border-radius: 1rem;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.cozonescontactsec2_heading {
+    font-size: 1.75rem;
+    font-weight: 600;
+    margin-bottom: 1rem;
+}
+
+.cozonescontactsec2_description {
+    font-size: 0.9rem;
+    line-height: 1.6;
+    margin-bottom: 2rem;
+}
+
+.cozonescontactsec2_details {
+    display: flex;
+    flex-direction: column;
+    gap: 2rem;
+}
+
+.cozonescontactsec2_item {
+    display: flex;
+    gap: 1rem;
+    align-items: center;
+}
+
+.cozonescontactsec2_iconbox {
+    width: 48px;
+    height: 48px;
+    background: white;
+    /* icons now in white background */
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.cozonescontactsec2_icon {
+    width: 24px;
+    height: 24px;
+    color: #011CCD;
+    /* icon color matches blue */
+}
+
+.cozonescontactsec2_label {
+    font-size: 0.75rem;
+    font-weight: 600;
+}
+
+ .cozonescontactsec2_link {
+    text-decoration: none;
+}
+
+.cozonescontactsec2_value {
+    font-size: 1.125rem;
+    font-weight: bold;
+    color: white;
+    text-decoration: none;
+}
+
+.cozonescontactsec2_divider {
+    border: 1px solid rgba(255, 255, 255, 0.3);
+    /* subtle white divider */
+}
+
+/* Right Form Section */
+.cozonescontactsec2_form {
+    flex: 2;
+    background: #ffffff;
+    /* form background stays white */
+    padding: 2rem;
+    border-radius: 1rem;
+    box-shadow: 0 2px 8px rgba(1, 28, 205, 0.2);
+    /* subtle blue shadow */
+}
+
+.cozonescontactsec2_formcontent {
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+}
+
+.cozonescontactsec2_grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 1.5rem;
+}
+
+@media (min-width: 768px) {
+    .cozonescontactsec2_grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+.cozonescontactsec2_labeltext {
+    display: block;
+    font-weight: 600;
+    margin-bottom: 0.25rem;
+    color: #011CCD;
+    /* label text in blue */
+}
+
+.cozonescontactsec2_input,
+.cozonescontactsec2_textarea {
+    width: 100%;
+    border: 1px solid #898989;
+    /* border in blue */
+    border-radius: 0.5rem;
+    padding: 0.75rem;
+    outline: none;
+    transition: 0.2s;
+}
+
+.cozonescontactsec2_input:focus,
+.cozonescontactsec2_textarea:focus {
+    border-color: #4f4f4f;
+    box-shadow: 0 0 0 2px rgba(96, 96, 96, 0.2);
+    /* blue focus glow */
+}
+
+.cozonescontactsec2_textarea {
+    resize: none;
+}
+
+.cozonescontactsec2_button {
+    background: #011CCD;
+    /* button in main blue */
+    color: white;
+    /* text white */
+    font-weight: 600;
+    padding: 0.75rem 1.5rem;
+    border-radius: 0.5rem;
+    border: none;
+    cursor: pointer;
+    transition: background 0.3s;
+}
+
+.cozonescontactsec2_button:hover {
+    background: #0d1aa0;
+    /* slightly darker blue on hover */
+}

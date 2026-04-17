@@ -1,0 +1,263 @@
+/* ==================== HEADER ==================== */
+.cozoneheader_main {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 14px 90px;
+    background: linear-gradient(135deg, #ffffff 0%, #f8f9ff 100%);
+    border-bottom: 1px solid rgba(193, 193, 193, 0.4);
+    font-family: "Poppins", sans-serif;
+    position: relative;
+    z-index: 1000;
+    transition: all 0.3s ease;
+}
+
+/* ==================== LOGO ==================== */
+.cozoneheader_logo {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    height: 60px;
+    text-decoration: none;
+    color: inherit;
+    cursor: pointer;
+}
+
+.cozoneheader_logo_img {
+    height: 100%;
+    width: auto;
+    object-fit: contain;
+    border-radius: 8px;
+    transition: transform 0.3s ease;
+}
+
+.cozoneheader_logo_text {
+    display: flex;
+    flex-direction: column;
+    font-weight: 700;
+    line-height: 1;
+    letter-spacing: 0.5px;
+}
+
+.cozoneheader_logo_dark {
+    color: #707070;
+    font-size: 22px;
+    font-weight: 700;
+}
+
+.cozoneheader_logo_orange {
+    color: #011ccd;
+    font-size: 30px;
+    font-weight: 800;
+}
+
+/* ==================== NAVIGATION ==================== */
+.cozoneheader_nav {
+    display: flex;
+    align-items: center;
+}
+
+.cozoneheader_nav_list {
+    display: flex;
+    list-style: none;
+    align-items: center;
+    gap: 30px;
+}
+
+/* ==================== NAV LINKS ==================== */
+.cozoneheader_nav_link {
+    position: relative;
+    text-decoration: none;
+    color: #4a4a4a;
+    font-size: 16px;
+    font-weight: 500;
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    transition: color 0.3s ease, transform 0.2s ease;
+    padding: 5px;
+    border-radius: 5px;
+}
+
+.cozoneheader_nav_link::after {
+    content: "";
+    position: absolute;
+    bottom: -4px;
+    left: 0;
+    width: 0%;
+    height: 2px;
+    background-color: #011ccd;
+    border-radius: 2px;
+    transition: width 0.3s ease;
+}
+
+.cozoneheader_nav_link:hover {
+    color: white;
+    background: #011ccd;
+    transform: translateY(-2px);
+}
+
+.cozoneheader_nav_link:hover::after {
+    width: 100%;
+}
+
+/* ==================== ACTIVE LINK STYLE ==================== */
+.cozoneheader_active_link {
+    color: white !important;
+    font-weight: 600;
+    background-color: #011ccd;
+}
+
+.cozoneheader_active_link::after {
+    width: 100%;
+    background-color: #011ccd;
+}
+
+/* ==================== CTA BUTTON ==================== */
+.cozoneheader_btn_survey {
+    background-color: #011ccd;
+    color: white;
+    border: none;
+    padding: 10px 24px;
+    font-weight: 600;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 15px;
+    transition: all 0.3s ease;
+    box-shadow: 0 3px 10px rgba(1, 28, 205, 0.25);
+}
+
+.cozoneheader_btn_survey:hover {
+    background-color: #0015a6;
+    transform: translateY(-3px);
+    box-shadow: 0 6px 14px rgba(1, 28, 205, 0.4);
+}
+
+/* ==================== MENU ICON ==================== */
+.cozoneheader_menu_icon {
+    display: none;
+    cursor: pointer;
+    color: #011ccd;
+    z-index: 1100;
+    font-size: 26px;
+    transition: transform 0.3s ease;
+}
+
+.cozoneheader_menu_icon:hover {
+    transform: scale(1.1);
+}
+
+/* ==================== DROPDOWN MENU ==================== */
+.cozoneheader_dropdown {
+    position: relative;
+}
+
+.cozoneheader_dropdown_menu {
+    position: absolute;
+    top: 100%;
+    left: 0;
+    background: #ffffff;
+    border-radius: 8px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+    list-style: none;
+    padding: 10px 0;
+    min-width: 200px;
+    z-index: 10;
+    opacity: 0;
+    visibility: hidden;
+    transform: translateY(10px);
+    transition: all 0.3s ease;
+}
+
+.cozoneheader_dropdown:hover .cozoneheader_dropdown_menu {
+    opacity: 1;
+    visibility: visible;
+    transform: translateY(0);
+}
+
+.cozoneheader_dropdown_item {
+    display: block;
+    padding: 10px 16px;
+    color: #111827;
+    text-decoration: none;
+    font-weight: 500;
+    transition: background 0.3s ease, color 0.3s ease;
+    border-radius: 6px;
+}
+
+.cozoneheader_dropdown_item:hover {
+    background-color: #011ccd;
+    color: #fff;
+}
+
+/* ==================== RESPONSIVE ==================== */
+@media screen and (max-width: 768px) {
+    .cozoneheader_main {
+        padding: 12px 18px;
+    }
+
+    .cozoneheader_nav_list {
+        gap: 22px;
+    }
+
+    .cozoneheader_btn_survey {
+        padding: 9px 18px;
+        font-size: 14px;
+    }
+
+    /* Dropdown adjustment for small screens */
+    .cozoneheader_dropdown_menu {
+        position: static;
+        box-shadow: none;
+        opacity: 1;
+        visibility: visible;
+        transform: none;
+        background: none;
+        padding: 0;
+    }
+
+    .cozoneheader_dropdown_item {
+        padding: 8px 0;
+    }
+}
+
+@media screen and (max-width: 426px) {
+    .cozoneheader_menu_icon {
+        display: block;
+    }
+
+    .cozoneheader_nav {
+        position: fixed;
+        top: 0;
+        right: -100%;
+        height: 100vh;
+        width: 250px;
+        background: linear-gradient(180deg, #ffffff 0%, #f5f7ff 100%);
+        box-shadow: -2px 0 12px rgba(0, 0, 0, 0.15);
+        transition: right 0.4s ease;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+    }
+
+    .cozoneheader_nav_open {
+        right: 0;
+    }
+
+    .cozoneheader_nav_list {
+        flex-direction: column;
+        gap: 26px;
+        text-align: center;
+    }
+
+    .cozoneheader_nav_link {
+        font-size: 18px;
+        color: #011ccd;
+    }
+
+    .cozoneheader_btn_survey {
+        width: 100%;
+        margin-top: 20px;
+    }
+}

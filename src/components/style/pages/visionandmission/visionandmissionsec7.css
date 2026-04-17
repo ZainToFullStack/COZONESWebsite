@@ -1,0 +1,83 @@
+.cozonesearchsec7_section {
+    background-color: #ffffff;
+    padding: 4rem 1rem;
+    display: flex;
+    justify-content: center;
+}
+
+.cozonesearchsec7_container {
+    max-width: 1000px;
+    width: 100%;
+    color: #011ccd;
+}
+
+/* Heading */
+.cozonesearchsec7_heading {
+    font-size: 1.8rem;
+    font-weight: 800;
+    color: #011ccd;
+    margin-bottom: 1rem;
+}
+
+/* Paragraph */
+.cozonesearchsec7_paragraph {
+    color: #000000;
+    font-size: 1rem;
+    line-height: 1.7;
+    margin-bottom: 2rem;
+}
+
+/* Info Box */
+.cozonesearchsec7_box {
+    background-color: rgba(1, 28, 205, 0.05);
+    border: 1px solid rgba(1, 28, 205, 0.1);
+    border-radius: 12px;
+    padding: 2rem;
+    box-shadow: 0 4px 12px rgba(1, 28, 205, 0.1);
+}
+
+/* Subheading */
+.cozonesearchsec7_subheading {
+    font-size: 1.2rem;
+    font-weight: 700;
+    color: #011ccd;
+    margin-bottom: 1.5rem;
+}
+
+/* Grid Layout */
+.cozonesearchsec7_grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 1.5rem;
+}
+
+@media (min-width: 768px) {
+    .cozonesearchsec7_grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+/* List */
+.cozonesearchsec7_list {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    color: #000000;
+    font-size: 0.95rem;
+}
+
+.cozonesearchsec7_list li {
+    display: flex;
+    align-items: flex-start;
+    gap: 0.5rem;
+    margin-bottom: 0.8rem;
+    line-height: 1.5;
+}
+
+/* Check Icon */
+.cozonesearchsec7_check {
+    color: #011ccd;
+    font-weight: bold;
+    margin-top: 2px;
+    flex-shrink: 0;
+}

@@ -1,0 +1,283 @@
+/* ===============================
+   IT Services Section 2 (Grid Version)
+   =============================== */
+
+.itservicessec2_section {
+    background-color: #f3f4f6;
+    max-width: 1600px;
+    margin: 0 auto;
+    padding: 80px 5%;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+/* ---------- Headings ---------- */
+.itservicessec2_subheading {
+    color: #011ccd;
+    font-weight: 600;
+    letter-spacing: 2px;
+    font-size: clamp(0.8rem, 1vw, 0.9rem);
+    margin-bottom: 8px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 8px;
+}
+
+.itservicessec2_heading {
+    color: #111827;
+    font-weight: 800;
+    font-size: clamp(1.5rem, 2vw, 2.2rem);
+    margin-bottom: 48px;
+    max-width: 650px;
+    line-height: 1.3;
+}
+
+/* ---------- Grid Layout ---------- */
+.itservicessec2_cards_container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 32px;
+    width: 100%;
+    align-items: stretch;
+    justify-items: center;
+}
+
+/* ---------- Card Base ---------- */
+.itservicessec2_card {
+    background: #fff;
+    width: 100%;
+    border-radius: 16px;
+    border-bottom-left-radius: 50px;
+    border: 2px solid #fff;
+    border-bottom: 10px solid #011ccd;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+    overflow: hidden;
+    position: relative;
+    transition: all ease-in-out 0.5s;
+    cursor: pointer;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.itservicessec2_card:hover {
+    background: #011ccd;
+    color: #fff;
+    transform: translateY(-4px);
+    box-shadow: 0 10px 20px rgba(1, 28, 205, 0.25);
+}
+
+.itservicessec2_card:hover .itservicessec2_image_container img {
+    transition: transform 0.5s ease-in-out;
+    transform: scale(1.1);
+}
+
+/* ---------- Image Section ---------- */
+.itservicessec2_image_outer {
+    width: 100%;
+    aspect-ratio: 16 / 10;
+    overflow: hidden;
+    position: relative;
+}
+
+.itservicessec2_image {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center center;
+    display: block;
+}
+
+/* ---------- Icon Box ---------- */
+.itservicessec2_icon_box {
+    position: absolute;
+    top: 12px;
+    right: 12px;
+    background-color: #011ccd;
+    padding: 12px;
+    border-radius: 8px;
+    transition: all 0.3s ease;
+}
+
+
+.itservicessec2_card:hover .itservicessec2_icon_box {
+    background-color: #fff;
+
+}
+
+.itservicessec2_icon {
+    width: 24px;
+    height: 24px;
+    color: #fff;
+    transition: color 0.3s ease;
+}
+
+.itservicessec2_card:hover .itservicessec2_icon {
+    color: #011ccd;
+}
+
+/* ---------- Card Content ---------- */
+.itservicessec2_card_content {
+    padding: 24px;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    text-align: left;
+    flex-grow: 1;
+    position: relative;
+}
+
+.itservicessec2_card_content .itservicessec2_card_button .itservicessec2_button_link {
+    display: inline-block;
+    margin-top: 16px;
+    padding: 10px 16px;
+    background-color: #011ccd;
+    border: 2px solid white;
+    color: #fff;
+    font-weight: 600;
+    border-radius: 10px;
+    text-decoration: none;
+    transition: background-color 0.56s ease-in-out;
+
+}
+
+.itservicessec2_card_content:hover .itservicessec2_card_button .itservicessec2_button_link {
+    background-color: #fff;
+    color: #011ccd;
+}
+
+/* ---------- Badge ---------- */
+.itservicessec2_badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    border-left: 4px solid #011ccd;
+    background: #e0e7ff;
+    color: #011ccd;
+    font-weight: 600;
+    font-size: 0.75rem;
+    border-radius: 0 8px 8px 0;
+    padding: 4px 8px;
+    margin-bottom: 12px;
+    transition: all 0.3s ease;
+}
+
+.itservicessec2_card:hover .itservicessec2_badge {
+    background: #fff;
+    color: #011ccd;
+}
+
+/* ---------- Titles & Text ---------- */
+.itservicessec2_card_title {
+    font-weight: 700;
+    font-size: 1.125rem;
+    margin-bottom: 8px;
+}
+
+.itservicessec2_card_text {
+    color: #4b5563;
+    font-size: 0.9rem;
+    line-height: 1.6;
+    margin-bottom: 24px;
+    flex-grow: 1;
+}
+
+.itservicessec2_card:hover .itservicessec2_card_text {
+    color: #f3f4f6;
+}
+
+/* ---------- Read More ---------- */
+.itservicessec2_readmore {
+    display: inline-flex;
+    align-items: center;
+    color: #011ccd;
+    font-weight: 600;
+    font-size: 0.9rem;
+    text-decoration: none;
+    transition: all 0.3s ease;
+}
+
+.itservicessec2_card:hover .itservicessec2_readmore {
+    color: #fff;
+}
+
+.itservicessec2_arrow {
+    width: 16px;
+    height: 16px;
+    margin-left: 4px;
+    transition: transform 0.2s ease;
+}
+
+.itservicessec2_readmore:hover .itservicessec2_arrow {
+    transform: translateX(4px);
+}
+
+/* ---------- Card Number ---------- */
+.itservicessec2_card_number {
+    position: absolute;
+    bottom: 20px;
+    right: 20px;
+    font-size: 1.25rem;
+    font-weight: 800;
+    color: #d1d5db;
+    transition: color 0.3s ease;
+}
+
+.itservicessec2_card:hover .itservicessec2_card_number {
+    color: #fff;
+}
+
+/* ---------- RESPONSIVENESS ---------- */
+
+/* ✅ Laptops (≤ 1280px) → 3 per row */
+@media (max-width: 1280px) {
+    .itservicessec2_cards_container {
+        grid-template-columns: repeat(auto, 1fr);
+        gap: 28px;
+    }
+}
+
+/* ✅ Tablets (≤ 992px) → 2 per row */
+@media (max-width: 992px) {
+    .itservicessec2_cards_container {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 24px;
+    }
+}
+
+/* ✅ Mobile (≤ 576px) → 1 per row */
+@media (max-width: 576px) {
+    .itservicessec2_cards_container {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+
+    .itservicessec2_card {
+        border-bottom-left-radius: 60px;
+    }
+
+    .itservicessec2_card_content {
+        padding: 16px;
+    }
+
+    .itservicessec2_card_title {
+        font-size: 1rem;
+    }
+
+    .itservicessec2_card_text {
+        font-size: 0.85rem;
+    }
+
+    .itservicessec2_readmore {
+        font-size: 0.85rem;
+    }
+
+    .itservicessec2_card_number {
+        font-size: 1rem;
+        bottom: 12px;
+        right: 16px;
+    }
+}

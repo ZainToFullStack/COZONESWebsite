@@ -1,0 +1,86 @@
+.cozonefaq_section {
+    background-color: #fff;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 3rem 1rem;
+}
+
+.cozonefaq_heading {
+    font-size: 2.5rem;
+    font-weight: 800;
+    color: #011ccd;
+    /* slate-900 */
+    text-align: center;
+}
+
+.cozonefaq_subtitle {
+    margin-top: 0.5rem;
+    text-align: center;
+    color: #475569;
+    /* gray-600 */
+    font-size: 1.125rem;
+    max-width: 36rem;
+}
+
+.cozonefaq_container {
+    margin-top: 2.5rem;
+    background-color: #fff;
+    border-radius: 0.75rem;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.08);
+    padding: 1.5rem;
+    width: 100%;
+    max-width: 56rem;
+}
+
+.cozonefaq_header {
+    display: flex;
+    align-items: center;
+    color: #011ccd;
+    /* teal-700 */
+    font-weight: 600;
+    font-size: 1.125rem;
+    margin-bottom: 1rem;
+}
+
+.cozonefaq_icon {
+    width: 1.5rem;
+    height: 1.5rem;
+    margin-right: 0.5rem;
+}
+
+.cozonefaq_item {
+    border: 1px solid #e2e8f0;
+    border-radius: 0.5rem;
+    padding: 1rem;
+}
+
+.cozonefaq_summary {
+    font-weight: 600;
+    cursor: pointer;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    list-style: none;
+}
+
+.cozonefaq_arrow {
+    width: 1.25rem;
+    height: 1.25rem;
+    color: #011ccd;
+    transition: transform 0.2s ease;
+}
+
+details[open] .cozonefaq_arrow {
+    transform: rotate(180deg);
+}
+
+.cozonefaq_text {
+    margin-top: 0.75rem;
+    color: #374151;
+    line-height: 1.6;
+}
+
+summary::-webkit-details-marker {
+    display: none;
+}

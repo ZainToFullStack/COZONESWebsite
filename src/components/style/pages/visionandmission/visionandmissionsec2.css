@@ -1,0 +1,160 @@
+.cozonevisionandmissionsec2_section {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 4rem 1.5rem;
+    display: flex;
+    flex-direction: column;
+    gap: 3rem;
+    align-items: center;
+    color: #1A16F9;
+    background-color: #ffffff;
+}
+
+@media (min-width: 1024px) {
+    .cozonevisionandmissionsec2_section {
+        flex-direction: row;
+        gap: 5rem;
+    }
+}
+
+/* Left Content */
+.cozonevisionandmissionsec2_left {
+    max-width: 550px;
+}
+
+/* Tag label */
+.cozonevisionandmissionsec2_tag {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    background-color: rgba(26, 22, 249, 0.1);
+    color: #1A16F9;
+    font-size: 0.9rem;
+    font-weight: 600;
+    border-radius: 9999px;
+    padding: 6px 14px;
+}
+
+.cozonevisionandmissionsec2_tagicon {
+    width: 16px;
+    height: 16px;
+}
+
+/* Heading and text */
+.cozonevisionandmissionsec2_heading {
+    font-size: 2rem;
+    font-weight: 800;
+    margin-top: 1rem;
+    color: #1A16F9;
+    transition: all 0.3s ease;
+}
+
+.cozonevisionandmissionsec2_heading:hover {
+    transform: translateY(-3px);
+    letter-spacing: 0.5px;
+}
+
+.cozonevisionandmissionsec2_paragraph {
+    color: #333;
+    line-height: 1.7;
+    margin-top: 1rem;
+}
+
+/* Grid Section */
+.cozonevisionandmissionsec2_grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 1rem;
+    margin-top: 1.5rem;
+    color: #1A16F9;
+    font-size: 0.95rem;
+}
+
+@media (min-width: 640px) {
+    .cozonevisionandmissionsec2_grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+.cozonevisionandmissionsec2_item {
+    display: flex;
+    align-items: center;
+    gap: 0.6rem;
+}
+
+.cozonevisionandmissionsec2_iconcircle {
+    background-color: #1A16F9;
+    color: #fff;
+    border-radius: 50%;
+    padding: 5px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.cozonevisionandmissionsec2_icon {
+    width: 20px;
+    height: 20px;
+}
+
+/* Right Image Section */
+.cozonevisionandmissionsec2_right {
+    position: relative;
+    flex: 1;
+    width: 100%;
+    max-width: 600px;
+}
+
+.cozonevisionandmissionsec2_image {
+    width: 100%;
+    border-radius: 20px;
+    box-shadow: 0 10px 20px rgba(26, 22, 249, 0.2);
+    object-fit: cover;
+    max-height: 400px;
+}
+
+/* Floating Box */
+.cozonevisionandmissionsec2_box {
+    position: absolute;
+    bottom: 20px;
+    right: 20px;
+    background-color: #ffffff;
+    border-radius: 16px;
+    box-shadow: 0 8px 16px rgba(26, 22, 249, 0.15);
+    padding: 1rem 1.5rem;
+    text-align: center;
+    max-width: 180px;
+}
+
+.cozonevisionandmissionsec2_number {
+    color: #1A16F9;
+    font-size: 2rem;
+    font-weight: 800;
+    line-height: 1;
+}
+
+.cozonevisionandmissionsec2_label {
+    color: #1A16F9;
+    font-weight: 600;
+    font-size: 0.9rem;
+    margin-top: 4px;
+}
+
+/* 📱 Responsive Adjustments */
+@media (max-width: 768px) {
+    .cozonevisionandmissionsec2_heading {
+        font-size: 1.6rem;
+    }
+
+    .cozonevisionandmissionsec2_paragraph {
+        font-size: 1rem;
+    }
+
+    .cozonevisionandmissionsec2_number {
+        font-size: 1.6rem;
+    }
+
+    .cozonevisionandmissionsec2_label {
+        font-size: 0.85rem;
+    }
+}

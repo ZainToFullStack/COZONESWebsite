@@ -1,0 +1,102 @@
+.cozonevisionandmissionsec6_workspace-section {
+    background-color: #ffffff;
+    padding: 4rem 1rem;
+    display: flex;
+    justify-content: center;
+}
+
+.cozonevisionandmissionsec6_workspace-container {
+    max-width: 900px;
+    width: 100%;
+    background: #ffffff;
+    border-radius: 1rem;
+    box-shadow: 0 10px 25px rgba(1, 28, 205, 0.15);
+    padding: 3.5rem 2.5rem;
+    text-align: center;
+    border: 1px solid rgba(1, 28, 205, 0.1);
+}
+
+/* Badge */
+.cozonevisionandmissionsec6_workspace-badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+    color: #011ccd;
+    background-color: rgba(1, 28, 205, 0.08);
+    border-radius: 9999px;
+    padding: 0.3rem 1rem;
+    font-size: 0.9rem;
+    font-weight: 500;
+    margin-bottom: 2rem;
+}
+
+.cozonevisionandmissionsec6_workspace-badge .cozonevisionandmissionsec6_icon {
+    width: 20px;
+    height: 20px;
+}
+
+/* Heading */
+.cozonevisionandmissionsec6_workspace-heading {
+    font-size: 1.8rem;
+    font-weight: 800;
+    color: #011ccd;
+    margin-bottom: 1rem;
+}
+
+.cozonevisionandmissionsec6_workspace-heading .cozonevisionandmissionsec6_highlight {
+    color: #011ccd;
+    text-decoration: underline;
+}
+
+/* Description */
+.cozonevisionandmissionsec6_workspace-description {
+    color: #333333;
+    max-width: 700px;
+    margin: 0 auto 2.5rem;
+    line-height: 1.6;
+}
+
+/* Info Box */
+.cozonevisionandmissionsec6_info-box {
+    background-color: #011ccd;
+    border-radius: 0.75rem;
+    padding: 2rem;
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+}
+
+@media (min-width: 768px) {
+    .cozonevisionandmissionsec6_info-box {
+        flex-direction: row;
+        justify-content: center;
+    }
+}
+
+.cozonevisionandmissionsec6_info-card {
+    background-color: #ffffff;
+    border-radius: 0.75rem;
+    padding: 1.5rem;
+    flex: 1;
+    color: #011ccd;
+    border: 2px solid rgba(1, 28, 205, 0.3);
+    transition: all 0.3s ease-in-out;
+}
+
+.cozonevisionandmissionsec6_info-card:hover {
+    background-color: #011ccd;
+    color: #ffffff;
+    transform: translateY(-5px);
+}
+
+.cozonevisionandmissionsec6_info-card h2 {
+    font-size: 1.6rem;
+    font-weight: 700;
+    margin-bottom: 0.5rem;
+}
+
+.cozonevisionandmissionsec6_info-card p {
+    font-size: 0.9rem;
+    max-width: 200px;
+    margin: 0 auto;
+}

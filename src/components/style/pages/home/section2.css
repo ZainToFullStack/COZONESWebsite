@@ -1,0 +1,153 @@
+/* === MAIN CONTAINER === */
+.cozonesection2_container {
+    text-align: center;
+    max-width: 1280px;
+    margin: 0 auto;
+    padding: 4rem 1.5rem;
+    background-color: #f9fafb;
+}
+
+/* === HEADINGS === */
+.cozonesection2_heading {
+    font-size: 2rem;
+    font-weight: 800;
+    color: #111827;
+    margin-bottom: 0.5rem;
+}
+
+.cozonesection2_subtext {
+    color: #4b5563;
+    margin-bottom: 3rem;
+    max-width: 36rem;
+    margin-left: auto;
+    margin-right: auto;
+    font-size: 1rem;
+    line-height: 1.6;
+}
+
+/* === CARDS CONTAINER === */
+.cozonesection2_cards {
+    display: flex;
+    flex-direction: column;
+    gap: 3rem;
+    justify-content: center;
+    align-items: center;
+}
+
+@media (min-width: 768px) {
+    .cozonesection2_cards {
+        flex-direction: row;
+        gap: 4rem;
+    }
+}
+
+/* === CARD === */
+.cozonesection2_card {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    max-width: 280px;
+    text-align: center;
+}
+
+.cozonesection2_icon {
+    padding: 1.25rem;
+    border-radius: 9999px;
+    color: white;
+    margin-bottom: 1rem;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.cozonesection2_bg-blue {
+    background-color: #011ccd;
+    /* Brand blue */
+}
+
+.cozonesection2_bg-orange {
+    background-color: #011ccd;
+    /* Same tone for uniformity */
+}
+
+.cozonesection2_icon_svg {
+    width: 2rem;
+    height: 2rem;
+}
+
+/* === CARD TEXT === */
+.cozonesection2_card_title {
+    font-weight: 600;
+    font-size: 1.125rem;
+    color: #111827;
+    margin-bottom: 0.5rem;
+}
+
+.cozonesection2_card_desc {
+    color: #4b5563;
+    font-size: 0.9rem;
+    line-height: 1.6;
+}
+
+/* === LINK STYLING INSIDE CARD DESCRIPTION === */
+.cozonesection2_card_desc a {
+    color: #011ccd;
+    font-weight: 700;
+    text-decoration: none;
+    position: relative;
+    transition: all 0.3s ease;
+}
+
+/* Underline animation */
+.cozonesection2_card_desc a::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    bottom: -2px;
+    width: 0%;
+    height: 2px;
+    background-color: #011ccd;
+    transition: width 0.3s ease;
+}
+
+/* Hover underline expansion */
+.cozonesection2_card_desc a:hover::after {
+    width: 100%;
+}
+
+/* === RESPONSIVE OPTIMIZATION === */
+@media (max-width: 480px) {
+    .cozonesection2_container {
+        padding: 2.5rem 1rem;
+    }
+
+    .cozonesection2_heading {
+        font-size: 1.5rem;
+    }
+
+    .cozonesection2_subtext {
+        font-size: 0.9rem;
+        margin-bottom: 2rem;
+    }
+
+    .cozonesection2_card {
+        max-width: 240px;
+    }
+
+    .cozonesection2_icon {
+        padding: 1rem;
+    }
+
+    .cozonesection2_icon_svg {
+        width: 1.5rem;
+        height: 1.5rem;
+    }
+
+    .cozonesection2_card_title {
+        font-size: 1rem;
+    }
+
+    .cozonesection2_card_desc {
+        font-size: 0.8rem;
+    }
+}

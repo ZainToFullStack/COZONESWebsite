@@ -1,0 +1,358 @@
+/* === MAIN CONTAINER === */
+.cozone_sec1_container {
+    max-width: 1280px;
+    margin: 0 auto;
+    padding: 3.5rem 1.5rem;
+    display: flex;
+    /* flex-direction: column; */
+    /* Stack vertically on small screens */
+    align-items: center;
+    gap: 3rem;
+}
+
+/* Tablet and larger: place left/right side by side */
+@media (max-width: 768px) {
+    .cozone_sec1_container {
+        flex-direction: row;
+        justify-content: space-between;
+        align-items: center;
+        gap: 4rem;
+    }
+}
+
+/* === LEFT SECTION === */
+.cozone_sec1_left {
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+    flex: 1;
+}
+
+/* === BADGE === */
+.cozone_sec1_badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.4rem;
+    background: #ccd8fb;
+    color: #011CCD;
+    font-size: 0.75rem;
+    font-weight: 600;
+    border-radius: 9999px;
+    padding: 0.2rem 0.8rem;
+    width: max-content;
+    line-height: 1;
+}
+
+.cozone_sec1_icon {
+    width: 0.85rem;
+    height: 0.85rem;
+    stroke-width: 2;
+}
+
+/* === HEADING === */
+.cozone_sec1_heading {
+    font-size: 2rem;
+    font-weight: 800;
+    color: #111827;
+    line-height: 1.2;
+}
+
+.cozone_sec1_heading span {
+    color: #1a16f9;
+}
+
+@media (min-width: 768px) {
+    .cozone_sec1_heading {
+        font-size: 2.25rem;
+    }
+}
+
+/* === DESCRIPTION === */
+.cozone_sec1_desc {
+    color: #4b5563;
+    max-width: 36rem;
+    line-height: 1.6;
+}
+
+/* === LINK INSIDE DESCRIPTION === */
+.cozone_sec1_desc a {
+    color: #011CCD;
+    font-weight: 700;
+    text-decoration: none;
+    position: relative;
+    transition: color 0.3s ease;
+}
+
+.cozone_sec1_desc a::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    bottom: -2px;
+    width: 100%;
+    height: 2px;
+    background: #011CCD;
+    transform: scaleX(0);
+    transform-origin: right;
+    transition: transform 0.3s ease;
+}
+
+.cozone_sec1_desc a:hover {
+    color: #0019a8;
+}
+
+.cozone_sec1_desc a:hover::after {
+    transform: scaleX(1);
+    transform-origin: left;
+}
+
+/* === BUTTONS === */
+.cozone_sec1_btns {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1rem;
+}
+
+.cozone_sec1_btn_orange,
+.cozone_sec1_btn_white {
+    font-weight: 600;
+    padding: 0.75rem 1.5rem;
+    border-radius: 0.375rem;
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    transition: background 0.3s ease, color 0.3s ease;
+    cursor: pointer;
+    text-decoration: none;
+}
+
+
+.cozone_sec1_btn_orange {
+    background: #011CCD;
+    color: #ffffff;
+    border: 2px solid #011CCD;
+}
+
+.cozone_sec1_btn_orange:hover {
+    background: #ffffff;
+    color: #011CCD;
+}
+
+.cozone_sec1_btn_white {
+    border: 2px solid #011CCD;
+    color: #011CCD;
+    background: #ffffff;
+}
+
+.cozone_sec1_btn_white:hover {
+    background: #011CCD;
+    color: white;
+}
+
+.cozone_sec1_arrow,
+.cozone_sec1_arrow_small {
+    width: 1.25rem;
+    height: 1.25rem;
+}
+
+/* === WHATSAPP SECTION === */
+.cozone_sec1_whatsapp_text {
+    text-align: center;
+    font-size: 0.875rem;
+    color: #374151;
+    margin-top: 2rem;
+}
+
+.cozone_sec1_whatsapp_btns {
+    display: flex;
+    justify-content: center;
+    gap: 1rem;
+    margin-top: 0.75rem;
+}
+
+.cozone_sec1_btn_green,
+.cozone_sec1_btn_blue {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+    font-weight: 600;
+    color: white;
+    padding: 0.5rem 1.25rem;
+    border-radius: 0.375rem;
+    text-decoration: none;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+    transition: all 0.3s ease;
+}
+
+.cozone_sec1_btn_green {
+    background: #011CCD;
+    border: 2px solid #011CCD;
+}
+
+.cozone_sec1_btn_green:hover {
+    color: #011CCD;
+    background: #ffffff;
+}
+
+.cozone_sec1_btn_blue {
+    background: #ffffff;
+    color: #011CCD;
+    border: 2px solid #011CCD;
+    transition: all 0.4s ease;
+}
+
+.cozone_sec1_btn_blue:hover {
+    background: #0019a8;
+    color: #ffffff;
+}
+
+/* === FOOTER INFO === */
+.cozone_sec1_footer {
+    display: flex;
+    justify-content: center;
+    gap: 1.5rem;
+    font-size: 0.875rem;
+    color: #4b5563;
+    margin-top: 1.5rem;
+}
+
+@media (min-width: 768px) {
+    .cozone_sec1_footer {
+        justify-content: flex-start;
+    }
+}
+
+.cozone_sec1_footer_item {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+}
+
+.cozone_sec1_star {
+    color: #facc15;
+    width: 1.25rem;
+    height: 1.25rem;
+}
+
+.cozone_sec1_check {
+    color: #22c55e;
+    width: 1.25rem;
+    height: 1.25rem;
+}
+
+/* === RIGHT SECTION === */
+.cozone_sec1_right {
+    position: relative;
+    flex: 1;
+    display: flex;
+    justify-content: center;
+}
+
+.cozone_sec1_img {
+    width: 100%;
+    border-radius: 0.75rem;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+}
+
+.cozone_sec1_card {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    transform: translate(2rem, 2rem);
+    background: #ffffff;
+    border-radius: 0.75rem;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+    padding: 1.5rem;
+    max-width: 14rem;
+}
+
+.cozone_sec1_card_value {
+    font-size: 1.875rem;
+    font-weight: 700;
+    color: #011CCD;
+    margin-bottom: 0.25rem;
+}
+
+.cozone_sec1_card_text {
+    color: #6b7280;
+    font-size: 0.875rem;
+}
+
+/* === MOBILE OPTIMIZATION (≤480px) === */
+@media (max-width: 480px) {
+    .cozone_sec1_container {
+        padding: 2rem 1rem;
+        flex-direction: column;
+        text-align: left;
+        gap: 1.5rem;
+    }
+
+    .cozone_sec1_left {
+        align-items: center;
+        gap: 1rem;
+    }
+
+    .cozone_sec1_badge {
+        font-size: 0.7rem;
+        padding: 0.15rem 0.6rem;
+        gap: 0.3rem;
+    }
+
+    .cozone_sec1_heading {
+        font-size: 1.3rem;
+        line-height: 1.3;
+    }
+
+    .cozone_sec1_desc {
+        font-size: 0.8rem;
+        line-height: 1.4;
+        padding: 0 0.5rem;
+    }
+
+    .cozone_sec1_btns {
+        flex-direction: column;
+        align-items: center;
+        gap: 0.6rem;
+    }
+
+    .cozone_sec1_btn_orange,
+    .cozone_sec1_btn_white {
+        width: 80%;
+        font-size: 0.8rem;
+        padding: 0.6rem 1rem;
+    }
+
+    .cozone_sec1_whatsapp_text {
+        font-size: 0.75rem;
+        margin-top: 1.2rem;
+    }
+
+    .cozone_sec1_btn_green,
+    .cozone_sec1_btn_blue {
+        width: 75%;
+        font-size: 0.8rem;
+        padding: 0.6rem 1rem;
+        justify-content: center;
+    }
+
+    .cozone_sec1_footer {
+        flex-direction: column;
+        align-items: center;
+        gap: 0.6rem;
+        font-size: 0.75rem;
+        margin-top: 1rem;
+    }
+
+    .cozone_sec1_card {
+        transform: translate(1rem, 1rem);
+        padding: 1rem;
+        max-width: 10rem;
+    }
+
+    .cozone_sec1_card_value {
+        font-size: 1.3rem;
+    }
+
+    .cozone_sec1_card_text {
+        font-size: 0.7rem;
+    }
+}

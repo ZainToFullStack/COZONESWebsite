@@ -1,0 +1,90 @@
+.cozonevisionandmissionsec5_section {
+    background-color: #F8F8FC;
+    /* clean white background */
+    color: #011ccd;
+    /* primary theme color */
+    padding: 4rem 0;
+    transition: all 0.3s ease-in-out;
+}
+
+.cozonevisionandmissionsec5_container {
+    max-width: 1120px;
+    /* same as max-w-7xl */
+    margin: 0 auto;
+    padding: 0 1.5rem;
+    text-align: center;
+}
+
+/* Heading Section */
+.cozonevisionandmissionsec5_heading {
+    font-size: 1.75rem;
+    /* slightly smaller for a refined look */
+    font-weight: 800;
+    color: #011ccd;
+    margin-bottom: 0.75rem;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.cozonevisionandmissionsec5_subheading {
+    font-size: 1.05rem;
+    /* slightly smaller for visual balance */
+    font-weight: 400;
+    color: #333;
+    margin-bottom: 3rem;
+}
+
+/* Grid Layout */
+.cozonevisionandmissionsec5_grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 3rem;
+}
+
+@media (min-width: 640px) {
+    .cozonevisionandmissionsec5_grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (min-width: 768px) {
+    .cozonevisionandmissionsec5_grid {
+        grid-template-columns: repeat(3, auto);
+    }
+}
+
+/* Goal Boxes */
+.cozonevisionandmissionsec5_goal {
+    background-color: #011ccd;
+    box-shadow: 5px 5px 12px rgba(0, 0, 0, 0.1);
+    color: white;
+    padding: 2rem 1rem;
+    border-radius: 1rem;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.cozonevisionandmissionsec5_goal:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 20px rgba(1, 28, 205, 0.2);
+}
+
+/* Text inside goals */
+.cozonevisionandmissionsec5_number {
+    font-size: 2.25rem;
+    /* slightly smaller for harmony */
+    font-weight: 800;
+    color: white;
+    margin-bottom: 0.5rem;
+}
+
+.cozonevisionandmissionsec5_title {
+    font-weight: 600;
+    color: #e0e0ff;
+    margin-bottom: 0.25rem;
+}
+
+.cozonevisionandmissionsec5_desc {
+    font-size: 0.9rem;
+    color: #cfd3ff;
+    font-weight: 300;
+}

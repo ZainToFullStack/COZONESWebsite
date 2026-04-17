@@ -1,0 +1,63 @@
+        .cozoneclassessec2_blog {
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 20px;
+            line-height: 1.6;
+            font-family: Arial, sans-serif;
+        }
+
+        .cozoneclassessec2_blog-title {
+            font-size: 2rem;
+            margin-bottom: 15px;
+            text-align: center;
+            color: #011ccd;
+        }
+
+        .cozoneclassessec2_blog-intro {
+            font-size: 1.1rem;
+            margin-bottom: 30px;
+        }
+
+        .cozoneclassessec2_section-heading {
+            font-size: 1.5rem;
+            margin-top: 25px;
+            margin-bottom: 10px;
+        }
+
+        .cozoneclassessec2_subsection-title {
+            font-size: 1.2rem;
+            margin-top: 15px;
+        }
+
+        .cozoneclassessec2_subsection-content,
+        .cozoneclassessec2_section-content {
+            margin-bottom: 15px;
+        }
+
+        .cozoneclassessec2_section-list {
+            margin-left: 20px;
+            margin-bottom: 15px;
+        }
+
+        .cozoneclassessec2_list-item {
+            margin-bottom: 5px;
+        }
+
+        .cozone_blog_back {
+            background-color: #011ccd;
+            color: #fff;
+            padding: 0.5rem 1rem;
+            border: none;
+            border-radius: 0.5rem;
+            cursor: pointer;
+            margin-bottom: 1rem;
+            transition: background-color 0.2s ease;
+        }
+
+        .cozone_blog_back:hover {
+            background-color: #0040ff;
+        }
+
+        .cozone_blog_detail {
+            padding: 2rem 1rem;
+        }

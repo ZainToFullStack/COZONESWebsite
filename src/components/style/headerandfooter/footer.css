@@ -1,0 +1,241 @@
+/* === MAIN FOOTER CONTAINER === */
+.cozonefooter_main {
+    width: 100%;
+    margin: 0 auto;
+    padding: 40px 20px 15px;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    border-top: 1px solid #4a4a4a;
+    background: #0009b2;
+    color: #bfbfbf;
+    font-family: "Inter", Arial, sans-serif;
+    row-gap: 25px;
+    /* Reduced vertical spacing */
+    column-gap: 20px;
+    /* Balanced column spacing */
+}
+
+/* === COLUMNS === */
+.cozonefooter_col {
+    flex: 1 1 200px;
+    min-width: 180px;
+    margin: 0;
+}
+
+/* === LOGO SECTION === */
+.cozonefooter_logo {
+    display: flex;
+    align-items: center;
+    margin-bottom: 10px;
+}
+
+.cozonefooter_logo_img {
+    width: 180px;
+    height: auto;
+    object-fit: contain;
+    display: block;
+    margin-bottom: 8px;
+    border-radius: 6px;
+}
+
+.cozonefooter_logo_desc {
+    max-width: 280px;
+    font-size: 13.5px;
+    line-height: 1.5;
+    color: #e0e0e0;
+    margin: 0;
+}
+
+/* === HEADINGS === */
+.cozonefooter_heading {
+    color: #fff;
+    font-weight: 600;
+    margin-bottom: 10px;
+    font-size: 16px;
+}
+
+/* === LINKS === */
+.cozonefooter_list {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.cozonefooter_list li {
+    margin-bottom: 6px;
+}
+
+.cozonefooter_link {
+    color: #fff;
+    text-decoration: none;
+    font-size: 13.5px;
+    font-weight: 500;
+    padding: 4px 6px;
+    border-radius: 4px;
+    transition: all 0.3s ease;
+    display: inline-block;
+}
+
+.cozonefooter_link:hover {
+    color: #0009b2;
+    background: #fff;
+}
+
+/* === FOOTER DIVIDER === */
+.cozonefooter_divider {
+    flex-basis: 100%;
+    border: none;
+    margin: 5px 0;
+}
+
+/* === FOOTER BOTTOM === */
+.cozonefooter_bottom {
+    width: 100%;
+    margin-top: 10px;
+    border-top: 1px solid #4a4a4a;
+    padding-top: 10px;
+    font-size: 12.5px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    color: #ccc;
+    flex-wrap: wrap;
+    row-gap: 8px;
+}
+
+.cozonefooter_copy {
+    flex: 1;
+    text-align: left;
+    max-width: 70%;
+}
+
+.cozonefooter_social_icons {
+    display: flex;
+    gap: 10px;
+    justify-content: flex-end;
+    flex-wrap: wrap;
+}
+
+.cozonefooter_social_link {
+    text-decoration: none;
+    color: #0009b2;
+    background: #fff;
+    height: 32px;
+    width: 32px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+    font-size: 15px;
+    transition: all 0.3s ease;
+}
+
+.cozonefooter_social_link:hover {
+    color: #fff;
+    background: #0009b2;
+}
+
+/* === TABLET VIEW (<= 1024px) === */
+@media (max-width: 1024px) {
+    .cozonefooter_main {
+        justify-content: space-around;
+        padding: 35px 25px;
+        row-gap: 20px;
+    }
+
+    .cozonefooter_logo_img {
+        width: 160px;
+    }
+
+    .cozonefooter_logo_desc {
+        font-size: 13px;
+    }
+
+    .cozonefooter_heading {
+        font-size: 15px;
+    }
+}
+
+/* === MOBILE VIEW (<= 766px) === */
+@media (max-width: 766px) {
+    .cozonefooter_main {
+        flex-direction: column;
+        align-items: flex-start;
+        text-align: left;
+        padding: 25px 20px;
+        row-gap: 15px;
+    }
+
+    .cozonefooter_col {
+        width: 100%;
+        margin: 5px 0;
+    }
+
+    .cozonefooter_logo_img {
+        width: 150px;
+        margin-bottom: 6px;
+    }
+
+    .cozonefooter_logo_desc {
+        font-size: 13px;
+        line-height: 1.5;
+    }
+
+    .cozonefooter_bottom {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 6px;
+        font-size: 12px;
+    }
+
+    .cozonefooter_social_icons {
+        justify-content: flex-start;
+    }
+
+    .cozonefooter_link {
+        font-size: 14px;
+    }
+
+    .cozonefooter_heading {
+        font-size: 15px;
+    }
+}
+
+/* === EXTRA SMALL DEVICES (<= 480px) === */
+@media (max-width: 480px) {
+    .cozonefooter_main {
+        padding: 20px 15px;
+        row-gap: 12px;
+    }
+
+    .cozonefooter_logo_img {
+        width: 120px;
+    }
+
+    .cozonefooter_logo_desc {
+        font-size: 12.5px;
+        line-height: 1.4;
+    }
+
+    .cozonefooter_heading {
+        font-size: 14px;
+        margin-bottom: 6px;
+    }
+
+    .cozonefooter_link {
+        font-size: 13px;
+        padding: 3px 5px;
+    }
+
+    .cozonefooter_bottom {
+        font-size: 11.5px;
+        gap: 4px;
+    }
+
+    .cozonefooter_social_link {
+        height: 28px;
+        width: 28px;
+        font-size: 13px;
+    }
+}

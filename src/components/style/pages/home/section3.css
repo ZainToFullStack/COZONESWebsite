@@ -1,0 +1,137 @@
+/* === MAIN CONTAINER === */
+.cozonesection3_container {
+    max-width: 1280px;
+    margin: 0 auto;
+    padding: 4rem 1.5rem;
+    text-align: center;
+    background-color: #ffffff;
+    color: #1f2937;
+}
+
+/* === HEADINGS === */
+.cozonesection3_heading {
+    font-size: 2rem;
+    font-weight: 800;
+    color: #0f172a;
+    margin-bottom: 1rem;
+}
+
+.cozonesection3_subtext {
+    color: #4b5563;
+    max-width: 700px;
+    margin: 0 auto 3rem;
+    line-height: 1.7;
+    font-size: 1rem;
+}
+
+/* === CARDS CONTAINER === */
+.cozonesection3_cards {
+    display: flex;
+    flex-direction: column;
+    gap: 2rem;
+    justify-content: center;
+    align-items: center;
+}
+
+@media (min-width: 768px) {
+    .cozonesection3_cards {
+        flex-direction: row;
+        gap: 2rem;
+    }
+}
+
+/* === CARD === */
+.cozonesection3_card {
+    border-radius: 1rem;
+    padding: 2rem;
+    color: #fff;
+    text-align: center;
+    flex: 1;
+    max-width: 320px;
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.15);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.cozonesection3_card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 15px 25px rgba(0, 0, 0, 0.2);
+}
+
+/* === COLOR THEMES === */
+.cozonesection3_bg-teal {
+    background-color: #011ccd;
+    border: 2px solid white;
+}
+
+.cozonesection3_bg-orange {
+    border: 2px solid white;
+    background-color: #011ccd;
+}
+
+.cozonesection3_bg-green {
+    border: 2px solid white;
+    background-color: #011ccd;
+}
+
+/* === ICONS === */
+.cozonesection3_icon_wrapper {
+    display: flex;
+    justify-content: center;
+    margin-bottom: 1.5rem;
+}
+
+.cozonesection3_icon_bg {
+    background-color: rgba(255, 255, 255, 0.25);
+    border-radius: 9999px;
+    padding: 1rem;
+}
+
+.cozonesection3_icon {
+    width: 2rem;
+    height: 2rem;
+    color: #ffffff;
+}
+
+/* === CARD TEXT === */
+.cozonesection3_card_title {
+    font-weight: 600;
+    font-size: 1.1rem;
+    margin-bottom: 0.5rem;
+}
+
+.cozonesection3_card_city {
+    color: #e2e8f0;
+    font-size: 0.9rem;
+    margin-bottom: 0.8rem;
+}
+
+.cozonesection3_card_desc {
+    font-size: 0.85rem;
+    line-height: 1.6;
+    opacity: 0.95;
+}
+
+/* === RESPONSIVE OPTIMIZATION === */
+@media (max-width: 480px) {
+    .cozonesection3_container {
+        padding: 2.5rem 1rem;
+    }
+
+    .cozonesection3_heading {
+        font-size: 1.5rem;
+    }
+
+    .cozonesection3_subtext {
+        font-size: 0.9rem;
+        margin-bottom: 2rem;
+    }
+
+    .cozonesection3_card {
+        max-width: 260px;
+    }
+
+    .cozonesection3_icon {
+        width: 1.5rem;
+        height: 1.5rem;
+    }
+}
